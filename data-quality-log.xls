@@ -1,0 +1,5 @@
+Issue,Rows_Affected,Action_Taken,Reason
+Almost entirely empty row,1,Removed row at index 500,Insufficient transaction information
+Duplicate Order IDs,0,No action required,No duplicate Order IDs found
+Invalid dates,10,Converted invalid dates to NaT,Preserved transaction records without guessing dates
+Missing unit prices,8,Kept missing values as NaN,Avoided inserting incorrect selling prices
